@@ -64,8 +64,8 @@ TechCorp-SQL-Analysis/
 │   ├── 02_data_insertion.sql
 │   └── 03_data_analysis.sql
 │
-└── Screenshots/
-    └── query_results/
+└── results/
+    └── techcorp_query_result.pdf
 ```
 
 ## Tools & Technologies
